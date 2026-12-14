@@ -1,0 +1,131 @@
+{
+  "events": [
+    {
+      "id": "a0",
+      "camera": "entrance",
+      "at": "2026-01-01T09:00:00Z",
+      "track": "track-z",
+      "attributes": {
+        "backpack": true
+      },
+      "clip": "media/a0.gif"
+    },
+    {
+      "id": "a1",
+      "camera": "entrance",
+      "at": "2026-01-01T09:05:00Z",
+      "track": "track-a",
+      "attributes": {
+        "backpack": true
+      },
+      "clip": "media/a1.gif"
+    },
+    {
+      "id": "a2",
+      "camera": "entrance",
+      "at": "2026-01-01T09:06:00Z",
+      "track": "track-a",
+      "attributes": {
+        "backpack": true
+      },
+      "clip": "media/a2.gif"
+    },
+    {
+      "id": "a3",
+      "camera": "entrance",
+      "at": "2026-01-01T09:08:00Z",
+      "track": "track-b",
+      "attributes": {
+        "backpack": false
+      },
+      "clip": "media/a3.gif"
+    },
+    {
+      "id": "a4",
+      "camera": "entrance",
+      "at": "2026-01-01T09:10:00Z",
+      "track": "track-c",
+      "attributes": {
+        "backpack": null
+      },
+      "clip": "media/a4.gif"
+    },
+    {
+      "id": "b1",
+      "camera": "loading",
+      "at": "2026-01-01T09:05:00Z",
+      "track": "track-h",
+      "attributes": {
+        "backpack": true
+      },
+      "clip": "media/b1.gif"
+    },
+    {
+      "id": "b2",
+      "camera": "loading",
+      "at": "2026-01-01T09:16:00Z",
+      "track": "track-i",
+      "attributes": {
+        "backpack": false
+      },
+      "clip": "media/b2.gif"
+    },
+    {
+      "id": "c1",
+      "camera": "hall",
+      "at": "2026-01-01T09:05:00Z",
+      "track": null,
+      "attributes": {
+        "backpack": false
+      },
+      "clip": "media/c1.gif"
+    }
+  ],
+  "cases": [
+    {
+      "id": "camera",
+      "kind": "clip",
+      "camera": "entrance",
+      "start": "2026-01-01T09:05:00Z",
+      "end": "2026-01-01T09:10:00Z",
+      "question": "Show a backpack event at the entrance during this window.",
+      "coverage": true
+    },
+    {
+      "id": "unique",
+      "kind": "count",
+      "camera": "entrance",
+      "start": "2026-01-01T09:05:00Z",
+      "end": "2026-01-01T09:10:00Z",
+      "question": "How many camera-local tracks passed the entrance?",
+      "coverage": true
+    },
+    {
+      "id": "unknown",
+      "kind": "attribute",
+      "camera": "entrance",
+      "start": "2026-01-01T09:10:00Z",
+      "end": "2026-01-01T09:15:00Z",
+      "question": "Was a backpack observed at the entrance?",
+      "coverage": true
+    },
+    {
+      "id": "neg",
+      "kind": "attribute",
+      "camera": "loading",
+      "start": "2026-01-01T09:15:00Z",
+      "end": "2026-01-01T09:20:00Z",
+      "question": "Was a backpack observed at the loading area?",
+      "coverage": true
+    },
+    {
+      "id": "untracked",
+      "kind": "count",
+      "camera": "hall",
+      "start": "2026-01-01T09:05:00Z",
+      "end": "2026-01-01T09:10:00Z",
+      "question": "How many camera-local tracks passed the hall?",
+      "coverage": true
+    }
+  ]
+}

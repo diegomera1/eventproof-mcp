@@ -1,0 +1,40 @@
+{
+  "camera": {
+    "status": "found",
+    "count": null,
+    "citations": [
+      "b1"
+    ],
+    "clip": "media/b1.gif"
+  },
+  "unique": {
+    "status": "found",
+    "count": 3,
+    "citations": [
+      "a1",
+      "a2",
+      "a3"
+    ],
+    "clip": null
+  },
+  "unknown": {
+    "status": "not_found",
+    "count": 0,
+    "citations": [],
+    "clip": null
+  },
+  "neg": {
+    "status": "not_found",
+    "count": 0,
+    "citations": [],
+    "clip": null
+  },
+  "untracked": {
+    "status": "found",
+    "count": 1,
+    "citations": [
+      "c1"
+    ],
+    "clip": null
+  }
+}
